@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261222.2339",
+  "pack_version": "1.20261222.2347",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -989,13 +989,6 @@
     },
     {
       "folder": "shaderpacks",
-      "filename": "lyrae-shaders-0.1.0a.zip",
-      "url": "https://cdn.modrinth.com/data/EjUbGcrd/versions/8ihbM9j8/lyrae-shaders-0.1.0a.zip",
-      "sha512": "23087b4663e64d09ed64215c69814791de70f16896f3acbfec291461112cc8bfab4c28b7941f6a4ec30ab4c111956d1ea9b6bacd1bae9dc61532173f4ae96e38",
-      "size": 4588897
-    },
-    {
-      "folder": "shaderpacks",
       "filename": "MakeUp-UltraFast-9.6b.zip",
       "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
       "sha512": "a44b5d1fc74d62aae61b91c76ee84d2213547586b79119ab84926b78e30cafd01ed7ded3451f478fd1634f2e7026e839b828a4eb197ccf4408f599d23dc2dce4",
@@ -1028,13 +1021,6 @@
       "url": "https://cdn.modrinth.com/data/BS9T99lD/versions/tAx0UOBX/Shrimple_v0.12.zip",
       "sha512": "f294a570889be5397e3b21bdf7376b0dfc30b3ab0adf03ce994e682605374484b6fea4d2d0f6c4b83c54f2787dcc6d2b3a8387fe3dc4b7cb5ca7915d21d1fcd1",
       "size": 10884315
-    },
-    {
-      "folder": "shaderpacks",
-      "filename": "SoftVoxelsLite_v2.0.zip",
-      "url": "https://cdn.modrinth.com/data/Xl42lc6c/versions/IxJIqh4s/SoftVoxelsLite_v2.0.zip",
-      "sha512": "e9e9f9d949dba32a0d5b1d61136d2b37bb1b3aa39601e8e05f6b61a1c20549c32f20e2bb0bd7a22f681ad87e5c6d0ef09bb7404bf49e3d46d39878d02790b174",
-      "size": 2132538
     },
     {
       "folder": "shaderpacks",
