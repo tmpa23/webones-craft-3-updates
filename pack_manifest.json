@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261222.2347",
+  "pack_version": "1.20261223.1823",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -629,6 +629,13 @@
       "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar",
       "sha512": "5d56ec2d1e5f994c9b63cf7578e9ed1be2cd4f58a055503e32bdd90c80d9802af04d3f6e1eec08394180e196ce32b2c2e71df8ba19d918e77df1694c9007e7e1",
       "size": 11347884
+    },
+    {
+      "folder": "mods",
+      "filename": "neufap-neoforge-1.1.2.jar",
+      "url": "https://neufap.com/files/neufap-neoforge-1.1.2.jar",
+      "sha512": "257e816f7ac618a366e926f158eb98a64b2d8e71f67ac39744ea43712bc5b326b76b74079aae7481226aa4984091048e6872ea857448b7f12a3ddf4246f551a6",
+      "size": 45020350
     },
     {
       "folder": "mods",
