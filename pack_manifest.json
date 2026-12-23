@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261222.2252",
+  "pack_version": "1.20261222.2308",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -90,6 +90,13 @@
       "url": "https://cdn.modrinth.com/data/KPsw5jDu/versions/dQqV3sci/colorwheel_patcher-neoforge-1.0.5%2Bmc1.21.1.jar",
       "sha512": "902bca40ac980f4aab2564d64cf47a698b18f44234f9757c9125f755f9890d3350ca4e28e25e601ea8031139cab5b6bf897298bc4033e39ef86c9d7054705cb2",
       "size": 210569
+    },
+    {
+      "folder": "mods",
+      "filename": "configuration-neoforge-1.21.1-3.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/3WjjSM5O/versions/6Mztfq1u/configuration-neoforge-1.21.1-3.1.1.jar",
+      "sha512": "46306da16d19fc187e077a37b57ec1fdf2821b63bbdff8d652fcb33c391d2afd79d9f7be72178adb9476170353d7450ab9ee048c7d880e8abbc3481df2eca025",
+      "size": 423189
     },
     {
       "folder": "mods",
@@ -352,13 +359,6 @@
     },
     {
       "folder": "mods",
-      "filename": "hardcorerevival-neoforge-1.21.1-21.1.22.jar",
-      "url": "https://cdn.modrinth.com/data/HqKoXaXz/versions/uz0zlIe3/hardcorerevival-neoforge-1.21.1-21.1.22.jar",
-      "sha512": "5e29cf3d17747e374b373e5430a432e3ae77d3470fad4391d3656238c160d4f574e00db27428ac66c08c4f57b7099fe390e126a1c3fa5e923891f1a958516c9b",
-      "size": 250676
-    },
-    {
-      "folder": "mods",
       "filename": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
       "sha512": "c115cad7b060373fc597aae08c685e2d56f173b88b792a4a2c229e222f8da293b99865e9553cf716483d3c3d6a18f31c51c5dd55be22d4625ed2c962d7b94fd0",
@@ -538,6 +538,13 @@
       "url": "https://cdn.modrinth.com/data/sWRStFpH/versions/dJNuOIvA/mattupolisphone112.jar",
       "sha512": "b94906807cb221c58fbee45c1c455a41c56807dce6ef12370a418dae250613378cc17b82afa70b6fed8193708b7b4ed75735b87ad3fbdc0f2fbba6f6ef04d16a",
       "size": 1450178
+    },
+    {
+      "folder": "mods",
+      "filename": "medsystem-neoforge-2.15.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/sodxIUKj/versions/tuBygyfV/medsystem-neoforge-2.15.0%2B1.21.1.jar",
+      "sha512": "321eeb2baac0693c8288bbcc5009a23175a4a9671206433f35e4e4797855cff5aa339922e930ece262ebd11e767fd7a06f15041096f64d9c94f2378d53b06bed",
+      "size": 1039796
     },
     {
       "folder": "mods",
@@ -769,6 +776,13 @@
       "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MpRgZvM7/supplementaries-1.21.1-4.1.8-neoforge.jar",
       "sha512": "4b7b367d85bf0f60485b4743421c52bdc02982aa0de1b5ae66f815651e9f334507f810eb795766ca8f3ba2532209bc814d0aff1c87e76cf2dceef89132f98762",
       "size": 13948218
+    },
+    {
+      "folder": "mods",
+      "filename": "tarkovcraft_core-neoforge-2.12.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/sv7NcCnk/versions/AhkcccYH/tarkovcraft_core-neoforge-2.12.0%2B1.21.1.jar",
+      "sha512": "c790ab7e14fa279cdd9ee8e4f9454afda8e812dcc57b564b8db2055b803fa24d326ecc653bbb82f3ae82ccf090a8f60c0b009ce809ed4c0ad871783030b470bf",
+      "size": 1675333
     },
     {
       "folder": "mods",
