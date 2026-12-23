@@ -1,12 +1,19 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261222.1840",
+  "pack_version": "1.20261222.1905",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
   "java21_url": "https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jre/hotspot/normal/eclipse",
   "config_bundle_url": "https://raw.githubusercontent.com/tmpa23/webones-craft-3-updates/refs/heads/main/config_bundle.zip",
   "files": [
+    {
+      "folder": "mods",
+      "filename": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "sha512": "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937",
+      "size": 75804
+    },
     {
       "folder": "mods",
       "filename": "architectury-13.0.12-neoforge.jar",
@@ -191,6 +198,13 @@
     },
     {
       "folder": "mods",
+      "filename": "emi-1.1.24+1.21.1+neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
+      "sha512": "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd",
+      "size": 1111538
+    },
+    {
+      "folder": "mods",
       "filename": "ends_delight-2.6.1+neoforge.1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/yHN0njMr/versions/YTApg6Hl/ends_delight-2.6.1%2Bneoforge.1.21.1.jar",
       "sha512": "1cb6893f285ce3bc3b2ab19e355ca14bb409e2b078e202ee273e722357494a68b156be097cbd3ceae860e985787fe37b053446bc1258884e831d7b01b4ad76a9",
@@ -345,10 +359,31 @@
     },
     {
       "folder": "mods",
+      "filename": "InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+      "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/vjuNnHLv/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+      "sha512": "521296cc7e4fa48e06eb0c00d430968c7b879946db5b02e632cc724672759ac152e11bd9d320bd09f7418edd6fe4ece521a1a2cac49d7f5687519c69a0bcbf12",
+      "size": 1295466
+    },
+    {
+      "folder": "mods",
       "filename": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
       "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5",
       "size": 2540723
+    },
+    {
+      "folder": "mods",
+      "filename": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2",
+      "size": 726853
+    },
+    {
+      "folder": "mods",
+      "filename": "JadeAddons-1.21.1-NeoForge-6.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/xuDOzCLy/versions/O3F6Dkle/JadeAddons-1.21.1-NeoForge-6.1.2.jar",
+      "sha512": "7fc0f413a73e11af6463cc246d9390e0cbe14ff46d0778d9893be59bb1dbbf300a745cc50731412ab4a940f7fe06e5433fa61a423a38ff64b6c6742c5ee62c7b",
+      "size": 82315
     },
     {
       "folder": "mods",
@@ -405,6 +440,13 @@
       "url": "https://cdn.modrinth.com/data/1DWmBJVA/versions/UG2rQTsV/letsdo-vinery-neoforge-1.5.7.jar",
       "sha512": "15efebb6efd116b5e474242dfc89cabe2a2687edbf3e70b636a45b329a1f27cc368e5bc131fc67b63a46d6bb41e1443227894181bbb499facb3664f7d1a3bc5d",
       "size": 2103881
+    },
+    {
+      "folder": "mods",
+      "filename": "libIPN-neoforge-1.21.1-6.6.3.jar",
+      "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/BGe4KMlE/libIPN-neoforge-1.21.1-6.6.3.jar",
+      "sha512": "89383465eb8dfa296e7518dd0e6ddc1a242f4537a3183425f2319c79a3e97843ded0f5e13f86b095f2f09beacd2a1f249f554e0f4e18291209720826031a8b93",
+      "size": 626146
     },
     {
       "folder": "mods",
@@ -482,6 +524,13 @@
       "url": "https://cdn.modrinth.com/data/ghnOnAJe/versions/6jywYHaX/more_darkness-neoforge-1.21.1-2.0.1%2B1.21.1.jar",
       "sha512": "e08c8e75c249e2c74cc2f223bbd8c89b66270533d1835fc525e5223813009c6ccd406f5b81c0893fa315fdbf60ab2e379ff8fb0f22ffed84f5963776158773d1",
       "size": 48789
+    },
+    {
+      "folder": "mods",
+      "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "sha512": "f95c0cc881211ee0442434976775e07aae40b4a2ba4e3a85455bc57ca9d3c991e239cd98374a8abd442dc9c378dcd9001e2caa1bf69991d424b5652dd7f3483b",
+      "size": 73938
     },
     {
       "folder": "mods",
@@ -601,6 +650,13 @@
       "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar",
       "sha512": "e300d8686fec214bfdcb2e547f8a89c7bed7036c2ee45e7352294a16546a2b5f054c6212d5c52350ba1694b4114270495eaf4787dcb0a4595fc92a114b00f7e9",
       "size": 1888177
+    },
+    {
+      "folder": "mods",
+      "filename": "sophisticatedstorage-1.21.1-1.6.31.2284.jar",
+      "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/UqI8RVOa/sophisticatedstorage-1.21.1-1.6.31.2284.jar",
+      "sha512": "f74d856c6623545c18316eae1bf13666639b1664cf9d2ec956e8698e2eaf4fd3c5168e76b348bd40611e576d5fe890ee25821829057505096748bc8838d48984",
+      "size": 2120828
     },
     {
       "folder": "mods",
@@ -730,6 +786,13 @@
     },
     {
       "folder": "shaderpacks",
+      "filename": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "url": "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip",
+      "sha512": "dafc60be4980ec40f40edc0f2625cb0976f3c9ce5ed86383146a120480826bb1de70ef5e38b7f1437294ed4d38c6ef3c82ebef0ae4e00b8cee165788c9c18280",
+      "size": 1791406
+    },
+    {
+      "folder": "shaderpacks",
       "filename": "ComplementaryReimagined_r5.10.1.zip",
       "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
       "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
@@ -737,10 +800,31 @@
     },
     {
       "folder": "shaderpacks",
+      "filename": "ComplementaryUnbound_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+      "sha512": "a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02",
+      "size": 567670
+    },
+    {
+      "folder": "shaderpacks",
+      "filename": "Event-horison-v1.0.zip",
+      "url": "https://cdn.modrinth.com/data/qMyruXtk/versions/Upepw7cA/Event-horison-v1.0.zip",
+      "sha512": "50ba32c3645a092b787d08add8b4a5ce66f04636140e5a7e690d4babf56fdce55c329ddc27d006a579ec15270fd6b907695ed31cbc130d44bf87dbd0e83575d4",
+      "size": 38854
+    },
+    {
+      "folder": "shaderpacks",
       "filename": "Insanity-Shader-Universal-v1.650.zip",
       "url": "https://cdn.modrinth.com/data/EQWX2WiO/versions/TK0ZSsk0/Insanity-Shader-Universal-v1.650.zip",
       "sha512": "853c610480d50b799c95c43299ac32c0146ed4dd5f833d7a7229ec1f670aac6cc84b672b72d3d572b4fc822ff772d3270cbaa5d476eed9c53b85ee73fd748310",
       "size": 1037373
+    },
+    {
+      "folder": "shaderpacks",
+      "filename": "Kappa_v5.3.zip",
+      "url": "https://cdn.modrinth.com/data/Y8161YLz/versions/8p4viq8V/Kappa_v5.3.zip",
+      "sha512": "1103f42fe599ac6634675aa58e17de94b77b89ba148f30f3b4168eaebfe9e6ebc7fec76968c33b145d64e3234746efe3a932e0c2c46785f7e1b5b8bda8d355f9",
+      "size": 3872527
     },
     {
       "folder": "shaderpacks",
@@ -772,10 +856,24 @@
     },
     {
       "folder": "shaderpacks",
+      "filename": "Solas Shader V3.10.zip",
+      "url": "https://cdn.modrinth.com/data/EpQFjzrQ/versions/wRYuBRyE/Solas%20Shader%20V3.10.zip",
+      "sha512": "f08349c5e0887c44b2163878ac4c0b40acb7712cbf8b7ff85f184a441123831c147beaeda4b2aa92f095e2c87ecb6803a5541b2673e0dd17fc49c4a0715dc6a7",
+      "size": 1274622
+    },
+    {
+      "folder": "shaderpacks",
       "filename": "Spooklementary_v2.0.4.zip",
       "url": "https://cdn.modrinth.com/data/6uJCfiCH/versions/rcr90eRP/Spooklementary_v2.0.4.zip",
       "sha512": "64d6e2442253bbe016ba88cb347884b34e261deed846b96185d33dd9e9c3e79706a3ef4aa6b563793951e02edfff6349a3fb7f72c9574b49f3e7a07f39eaa6f9",
       "size": 558206
+    },
+    {
+      "folder": "shaderpacks",
+      "filename": "VPT-1.3.0.zip",
+      "url": "https://cdn.modrinth.com/data/g2fXmOBp/versions/ICXUPGbM/VPT-1.3.0.zip",
+      "sha512": "fa57693fae5915dd8aea0e0b3d3c3e59c54062662872d6e0da457b7f8b53de924879a22128e3be6d06405a1e7219023050619eb869ac59efffee704c23046a39",
+      "size": 10887936
     }
   ]
 }
