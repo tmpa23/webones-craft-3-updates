@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261222.1905",
+  "pack_version": "1.20261222.2104",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -48,6 +48,13 @@
       "url": "https://cdn.modrinth.com/data/tAfmyK1G/versions/JTJQKEzu/brainrotUpdated6-1.0.0-neoforge-1.21.1.jar",
       "sha512": "9150f7f2149f1cb51f9d49a57c24e22b4b5190d50deb827beeb5b22dc9847356e13b77019afa768e57d0298aa04370ac84fef8452b9b22794c25f5922559eb83",
       "size": 11314521
+    },
+    {
+      "folder": "mods",
+      "filename": "butchercraft-2.6.5.jar",
+      "url": "https://cdn.modrinth.com/data/MT2Xm0ih/versions/zv719GLo/butchercraft-2.6.5.jar",
+      "sha512": "85d761f865e39d80a1746f1e75d26da75bc7ff5f3b647555877adadd65acbd75f4577d731208a72bd7846796e0bde515e1612f824d034a96d3c26d43bba572ee",
+      "size": 1981194
     },
     {
       "folder": "mods",
