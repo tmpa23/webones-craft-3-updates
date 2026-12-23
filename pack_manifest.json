@@ -1,12 +1,19 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261222.2104",
+  "pack_version": "1.20261222.2252",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
   "java21_url": "https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jre/hotspot/normal/eclipse",
   "config_bundle_url": "https://raw.githubusercontent.com/tmpa23/webones-craft-3-updates/refs/heads/main/config_bundle.zip",
   "files": [
+    {
+      "folder": "mods",
+      "filename": "aether-1.21.1-1.5.10-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/K5X5qMwG/aether-1.21.1-1.5.10-neoforge.jar",
+      "sha512": "4b004daed6d09362646e204f068dee28e80523e705e862778036c492775672071ca9cc95f9574a842f34d2e058b46138c6154c6a2f251dcdad7a8803907dad46",
+      "size": 40223909
+    },
     {
       "folder": "mods",
       "filename": "appleskin-neoforge-mc1.21-3.0.9.jar",
@@ -20,6 +27,13 @@
       "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
       "sha512": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f",
       "size": 584731
+    },
+    {
+      "folder": "mods",
+      "filename": "artifacts-neoforge-13.2.5.jar",
+      "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar",
+      "sha512": "9079bc8a22c237881b22b38027bbab2a8a2e685a1f49c1e1e0e5796f3e0a5509a130d73753c7b2980f12e4f00845f8e8c967ee969f1eadcd52139c2780afe09d",
+      "size": 1086922
     },
     {
       "folder": "mods",
@@ -191,6 +205,13 @@
     },
     {
       "folder": "mods",
+      "filename": "deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "sha512": "38d8d87878f39a063feb029db17702bedadf7554233ae56db6018c21225b6dff4d4cc31f4b0995254fd488e2a687f3b15bf9647c59dd42b9032791d34316ed0c",
+      "size": 3906057
+    },
+    {
+      "folder": "mods",
       "filename": "deimos-1.21.1-neoforge-2.9.jar",
       "url": "https://cdn.modrinth.com/data/WQaxNzFg/versions/HZWf6D78/deimos-1.21.1-neoforge-2.9.jar",
       "sha512": "5008054fe21199b7f6e9c65d91b31760e82968f5e2b5b4d12abfaedc75931363177bd7e3726a93c13ac14c432ea66b5c6a315fc9735e8cbc0aafdad3a76094ad",
@@ -209,6 +230,13 @@
       "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
       "sha512": "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd",
       "size": 1111538
+    },
+    {
+      "folder": "mods",
+      "filename": "endermanoverhaul-neoforge-1.21.1-2.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/Lq6ojcWv/versions/TH9YXp9r/endermanoverhaul-neoforge-1.21.1-2.0.3.jar",
+      "sha512": "d2032b35ed5dcf028a35a1d3da16a48b71d182fab1203bbf0f9f9123b99bb725730c60cdd8a9f48431c91f7ac9e04fa958aed842ee94114ade3a9418392ee6ab",
+      "size": 1330403
     },
     {
       "folder": "mods",
@@ -478,6 +506,13 @@
     },
     {
       "folder": "mods",
+      "filename": "lootr-neoforge-1.21.1-1.11.38.128.jar",
+      "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/ptToQiRD/lootr-neoforge-1.21.1-1.11.38.128.jar",
+      "sha512": "6e40c6f6fa3e8a82ad018a8bfe39b79b3117d6567d6dd8205780d823dd8af1785d4a5a85137a620c12a37af8fd666d60f4fb27d71717ece44171f62fab97dbc1",
+      "size": 1177461
+    },
+    {
+      "folder": "mods",
       "filename": "maidsoulkitchen-1.21.1-beta-v0.1.4.jar",
       "url": "https://cdn.modrinth.com/data/Q5ZXy0QB/versions/JvPRj6e1/maidsoulkitchen-1.21.1-beta-v0.1.4.jar",
       "sha512": "1ed68264c1ca746a4b12724029d3d98cd72283c261fddea6d47b92b840d31b7f384976e5ba15a045e794919ef05a7ad010a54df3b93ad2247abb1deaf1b4ec4f",
@@ -527,10 +562,24 @@
     },
     {
       "folder": "mods",
+      "filename": "moonlight-1.21.1-3.9.6-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
+      "sha512": "1171fe7c097b62342049a68ab7b02b1d208aeac50617f5aea8adef11ae452cc09f634887014bbccb1cfa7dd2baa4590258cf57598bd53330f2f826f379d74c71",
+      "size": 2394413
+    },
+    {
+      "folder": "mods",
       "filename": "more_darkness-neoforge-1.21.1-2.0.1+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/ghnOnAJe/versions/6jywYHaX/more_darkness-neoforge-1.21.1-2.0.1%2B1.21.1.jar",
       "sha512": "e08c8e75c249e2c74cc2f223bbd8c89b66270533d1835fc525e5223813009c6ccd406f5b81c0893fa315fdbf60ab2e379ff8fb0f22ffed84f5963776158773d1",
       "size": 48789
+    },
+    {
+      "folder": "mods",
+      "filename": "more_diseases_and_treatments-1.0.1-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/QM2kvhyJ/versions/Z7Iuwzkz/more_diseases_and_treatments-1.0.1-neoforge-1.21.1.jar",
+      "sha512": "4123800954a0107cce47df0e37ea5b04b4666d60fc5ba9c7cd0214e7667b33b08caa0b492dfe17bf74f71343a2fd576675cdd9fcd068ad8947b4907f6be5aac0",
+      "size": 1116260
     },
     {
       "folder": "mods",
@@ -562,6 +611,13 @@
     },
     {
       "folder": "mods",
+      "filename": "naturalist-2.0.7-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar",
+      "sha512": "5d56ec2d1e5f994c9b63cf7578e9ed1be2cd4f58a055503e32bdd90c80d9802af04d3f6e1eec08394180e196ce32b2c2e71df8ba19d918e77df1694c9007e7e1",
+      "size": 11347884
+    },
+    {
+      "folder": "mods",
       "filename": "nyfsspiders-neoforge-1.21.1-3.0.2.jar",
       "url": "https://cdn.modrinth.com/data/dOGM7ccu/versions/B2RgTf4a/nyfsspiders-neoforge-1.21.1-3.0.2.jar",
       "sha512": "3c64724baa476b5880c0e68399f599a2c3906fcf86c7fad086f27e37f09d3f73a6ac01d618ebb1d953a37016f3e375cdd9a82a4030fe0306bc194545ddfbc773",
@@ -583,6 +639,13 @@
     },
     {
       "folder": "mods",
+      "filename": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
+      "sha512": "fc843ef350c4af6748d9fd6ecd3c28f96262cf46d46a8329029f49ea4f9eb87238113a8a415e8bba2c4f346c718bf450194f6f5823dfbf1ae7312529a81c3e5c",
+      "size": 1223197
+    },
+    {
+      "folder": "mods",
       "filename": "PatPat-1.3.1+1.21.1+neoforge.jar",
       "url": "https://cdn.modrinth.com/data/dw7LChq9/versions/VKC3j9lS/PatPat-1.3.1%2B1.21.1%2Bneoforge.jar",
       "sha512": "a401c5687f8cc20c5c8c2f07bc04fcfaf8df64fcb343bef1a811e367814542633e93765facc0af280a5d427c9c7ecacdb7492d202d8b1ad4d9dfa28ab239e72f",
@@ -597,10 +660,38 @@
     },
     {
       "folder": "mods",
+      "filename": "regions-unexplored-0.6.3-neoforge-21.1.jar",
+      "url": "https://cdn.modrinth.com/data/Tkikq67H/versions/M9SMxdTX/regions-unexplored-0.6.3-neoforge-21.1.jar",
+      "sha512": "744b7c37cfc7613c0c5f8507a309f61adcb117ab4ac1c572ea7b167fa7bc64d6ab0096ef7a1f0be7d33c0614cf01f76b88f25cf35936040938930c82c8f42501",
+      "size": 6641783
+    },
+    {
+      "folder": "mods",
+      "filename": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "sha512": "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87",
+      "size": 341009
+    },
+    {
+      "folder": "mods",
+      "filename": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "sha512": "a9d20e345faa9bcb297bd95ac9524205834804d1bb13518397dd4f7f62b352b08c3339ee7f7870d3669078ceeb33d5c31ea527aecce4b31d62ec1ff7d8b562c8",
+      "size": 484332
+    },
+    {
+      "folder": "mods",
       "filename": "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/B3pb093D/versions/hZ6B2Z0x/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
       "sha512": "6d64c84505a5a8fbb96d106603065465c5a2314ec09636900c5c1a31014c12fa68f1a41e758313cbf0d6f95d9a1f53bd67339020f7d8db0e184c23f66aee0330",
       "size": 76369
+    },
+    {
+      "folder": "mods",
+      "filename": "simplehats-neoforge-1.21.1-0.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/t7zbSooi/simplehats-neoforge-1.21.1-0.4.1.jar",
+      "sha512": "db4f65911bdfaf21d68dc2d930ef0053069d6c518177b19095c051e0ba77754862c334215c7e613dda90351a86880995e043038ceb40987f5bfcfde72eda6cb3",
+      "size": 1407624
     },
     {
       "folder": "mods",
@@ -671,6 +762,13 @@
       "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
       "sha512": "970410d5b9eeaf2f821c5656a7ccd546c3bc8f84b914e8f502e7e71d4ee1ab4f527c12e13398508b75cdd78cf4ce457ff751651330c330e344d74c947bdf9567",
       "size": 207659
+    },
+    {
+      "folder": "mods",
+      "filename": "supplementaries-1.21.1-4.1.8-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MpRgZvM7/supplementaries-1.21.1-4.1.8-neoforge.jar",
+      "sha512": "4b7b367d85bf0f60485b4743421c52bdc02982aa0de1b5ae66f815651e9f334507f810eb795766ca8f3ba2532209bc814d0aff1c87e76cf2dceef89132f98762",
+      "size": 13948218
     },
     {
       "folder": "mods",
@@ -783,6 +881,34 @@
       "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
       "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48",
       "size": 1118651
+    },
+    {
+      "folder": "mods",
+      "filename": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "sha512": "7e3cf0b429e8a1c51dca094c2d8eabf12245bb42cbcd8b6e3e54959f931bef93201b81a08d200b417059aaa438e8eb445c3978a09568597bfb588199b7775967",
+      "size": 413763
+    },
+    {
+      "folder": "mods",
+      "filename": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/D6aZn0Em/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "sha512": "40513bacd13fa9860abcab507b1fc09dc51649af4b615ce466e0ec361557f02d35e6e44bea1cc17cb4120805f862aad01394eb185f46611e7be63dfd97f272df",
+      "size": 782160
+    },
+    {
+      "folder": "mods",
+      "filename": "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/Go3nbneL/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "sha512": "8b01b386f53feeaa55f0c62697578b82e00501e45e428b2a68df6bda34efb6a4b3b4e3582abf13fe767ebcb61aef9368186f53c03999958bef38f31c41a7f8b2",
+      "size": 493967
+    },
+    {
+      "folder": "mods",
+      "filename": "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "url": "https://cdn.modrinth.com/data/kidLKymU/versions/8U0dIfSM/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "sha512": "385d67e07f2c67af5ea387d92d92949d8f671e8f99204457b6396dbe987ac3b14c2bff765df5fcbaa68016604f82a1fc6ec5a69c012ca22ad088d1a7c9bc135d",
+      "size": 461244
     },
     {
       "folder": "resourcepacks",
