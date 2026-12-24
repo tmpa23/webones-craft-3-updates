@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261224.0018",
+  "pack_version": "1.20261224.0100",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -58,6 +58,13 @@
     },
     {
       "folder": "mods",
+      "filename": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "sha512": "f11583b69e1749893d234f48a3ef29791f87f106b484241f8ef512dc2d93e85234950f93d281b427bcfeb1de7edd5d3122eac3e6de8a64682b45283f510de904",
+      "size": 122050
+    },
+    {
+      "folder": "mods",
       "filename": "ballistix-1.21.1-1.3.0.jar",
       "url": "https://cdn.modrinth.com/data/XeEYk41R/versions/z3ygpA8i/ballistix-1.21.1-1.3.0.jar",
       "sha512": "b7edf26e3bc6e4e19cc7e4fc343440e369977bd003a4ea16b60a7dfe41cc5b03563e4e60828c3cf187b20ca3d39b5def346cbf86c6d7ea022c5a48c28c54885e",
@@ -90,6 +97,13 @@
       "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar",
       "sha512": "c1a5915bdf3f15ebfd51bbf501fc76a5c95508d72557f7ae0cb85af2a63cf35f1b8f7844a705f02c29d86a1b2682b5ef3aae1f32e59194edcae52ea40ed402fe",
       "size": 370879
+    },
+    {
+      "folder": "mods",
+      "filename": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "sha512": "314d8d8e640d73041f27e0f3f2cad7aad8b4c77dbd7fb31700ef7760362261f77085eed5289555c725d99c3f47a114e7290cd608f39c9f0f12ef74958463bdcc",
+      "size": 18382
     },
     {
       "folder": "mods",
@@ -265,6 +279,13 @@
       "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/XIRJSFQ0/DungeonsArise-1.21.1-2.1.68-release.jar",
       "sha512": "cf87e06c8a49c9147fac2cf4d218d0e0eb56bb75819ab85f84ed7ae775bb3e259e2ebd5c423696d4d9026f6a69698babf5e7c82c74e480fbbf107359ef30a97e",
       "size": 11842679
+    },
+    {
+      "folder": "mods",
+      "filename": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+      "sha512": "8eb18a280b265e598540306275b51a165836f4b14c6c703b6ced11fcac50bfab439e4deb69e222f62614a9f15fa0ef58e5bd84e20e37ae57755d9c2f8b134057",
+      "size": 220193
     },
     {
       "folder": "mods",
@@ -632,6 +653,13 @@
     },
     {
       "folder": "mods",
+      "filename": "modernfix-neoforge-5.29.1+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/ujMe59ec/modernfix-neoforge-5.29.1%2Bmc1.21.1.jar",
+      "sha512": "be7b1f20b73d01578f7472852d1150bb13b0af24c278c72ce7de0af64629def26101fc9c6e1cc77673a7f5025001952e793cdafaeb812bcb53f827664095386e",
+      "size": 633064
+    },
+    {
+      "folder": "mods",
       "filename": "moonlight-1.21.1-3.9.6-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
       "sha512": "1171fe7c097b62342049a68ab7b02b1d208aeac50617f5aea8adef11ae452cc09f634887014bbccb1cfa7dd2baa4590258cf57598bd53330f2f826f379d74c71",
@@ -692,6 +720,13 @@
       "url": "https://neufap.com/files/neufap-neoforge-1.1.2.jar",
       "sha512": "257e816f7ac618a366e926f158eb98a64b2d8e71f67ac39744ea43712bc5b326b76b74079aae7481226aa4984091048e6872ea857448b7f12a3ddf4246f551a6",
       "size": 45020350
+    },
+    {
+      "folder": "mods",
+      "filename": "noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/nJBE6tif/noisium-neoforge-2.3.0%2Bmc1.21-1.21.1.jar",
+      "sha512": "b50c37d2f69d51742d4407d272cea525b428784d2a39338d34b692937320495cd77d47b2d2321b3976713447028f50823e9ba44ca618900eba4ced907985ec84",
+      "size": 60296
     },
     {
       "folder": "mods",
@@ -779,6 +814,13 @@
     },
     {
       "folder": "mods",
+      "filename": "ScalableLux-neoforge-0.3.0-alpha.0.8-all.jar",
+      "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/9KuFoPhC/ScalableLux-neoforge-0.3.0-alpha.0.8-all.jar",
+      "sha512": "fa7bb3ee6641cf94b957b4c30635711e7f9d2b5e66b544899ce4ac039d8a59814ca7f7d97c0f66b3a80261d59a3ec3d328ad0d9dcdfc13d77af580f702094a94",
+      "size": 197423
+    },
+    {
+      "folder": "mods",
       "filename": "simplehats-neoforge-1.21.1-0.4.1.jar",
       "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/t7zbSooi/simplehats-neoforge-1.21.1-0.4.1.jar",
       "sha512": "db4f65911bdfaf21d68dc2d930ef0053069d6c518177b19095c051e0ba77754862c334215c7e613dda90351a86880995e043038ceb40987f5bfcfde72eda6cb3",
@@ -804,6 +846,13 @@
       "url": "https://cdn.modrinth.com/data/rGWEHQrP/versions/2iLK0Wz6/smallships-neoforge-1.21.1-2.0.2.jar",
       "sha512": "3ca7ec4a9f6800a5e9f90cb273e8495c5919c2d9a0707160a1d4391fa11c5525e3f76038f877023929d3e3104b3df79e8afc1138de0f7df64530649cb3b76d20",
       "size": 2815793
+    },
+    {
+      "folder": "mods",
+      "filename": "sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/EFEzBx1v/sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar",
+      "sha512": "45234810328b42b9feb5aa4d86c40247d9e8ab1aeaee7aa5c541e0e0a77ca0731034649b7e2b6cd96f076220fb95f5f2d64e87c2e390edfa623570e0a342f6b6",
+      "size": 483383
     },
     {
       "folder": "mods",
