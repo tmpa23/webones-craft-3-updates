@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261223.2110",
+  "pack_version": "1.20261224.0018",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -9,10 +9,10 @@
   "files": [
     {
       "folder": "mods",
-      "filename": "aaa_particles-neoforge-1.21.1-2.2.3.jar",
-      "url": "https://cdn.modrinth.com/data/En8uHTOK/versions/ePi58Pcx/aaa_particles-neoforge-1.21.1-2.2.3.jar",
-      "sha512": "48324b0cdc4b8e102590db1b532abc40346f3c4366b394480be592eee2ec1233faa7bf50a67971dea8246363f53b929c6d104c2bc9a931949fe7e2d221089372",
-      "size": 5067291
+      "filename": "aaa_particles-neoforge-1.21.1-2.3.4.jar",
+      "url": "https://maven.chloeprime.cn:4080/releases/cn/chloeprime/aaa_particles-neoforge-1.21.1/2.3.4/aaa_particles-neoforge-1.21.1-2.3.4.jar",
+      "sha512": "dd4e1f43312e6036a82c2f35299948560ed39200929b6c910f197eade3739e7080b8aed7691509ae0b850967a6daaa2a9543113cbed6e7df4cb5f1616be19581",
+      "size": 5637159
     },
     {
       "folder": "mods",
@@ -601,13 +601,6 @@
       "url": "https://cdn.modrinth.com/data/sWRStFpH/versions/dJNuOIvA/mattupolisphone112.jar",
       "sha512": "b94906807cb221c58fbee45c1c455a41c56807dce6ef12370a418dae250613378cc17b82afa70b6fed8193708b7b4ed75735b87ad3fbdc0f2fbba6f6ef04d16a",
       "size": 1450178
-    },
-    {
-      "folder": "mods",
-      "filename": "mcvmcomputers-1.4.15-1.21.1-neoforge.jar",
-      "url": "https://cdn.modrinth.com/data/l3oi8QvT/versions/fzzyRWBZ/mcvmcomputers-1.4.15-1.21.1-neoforge.jar",
-      "sha512": "9f1c5f428868156f5b2d40765d39d0fa1a377d25bb28495ea24e958d143c39e621988c862aa0b2ae7a49fbe8280c5aca3d9282fa54a930f34bc48594e028fe63",
-      "size": 6367306
     },
     {
       "folder": "mods",
