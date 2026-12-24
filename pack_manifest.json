@@ -1,12 +1,19 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261223.1823",
+  "pack_version": "1.20261223.2110",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
   "java21_url": "https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jre/hotspot/normal/eclipse",
   "config_bundle_url": "https://raw.githubusercontent.com/tmpa23/webones-craft-3-updates/refs/heads/main/config_bundle.zip",
   "files": [
+    {
+      "folder": "mods",
+      "filename": "aaa_particles-neoforge-1.21.1-2.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/En8uHTOK/versions/ePi58Pcx/aaa_particles-neoforge-1.21.1-2.2.3.jar",
+      "sha512": "48324b0cdc4b8e102590db1b532abc40346f3c4366b394480be592eee2ec1233faa7bf50a67971dea8246363f53b929c6d104c2bc9a931949fe7e2d221089372",
+      "size": 5067291
+    },
     {
       "folder": "mods",
       "filename": "aether-1.21.1-1.5.10-neoforge.jar",
@@ -20,6 +27,13 @@
       "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
       "sha512": "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937",
       "size": 75804
+    },
+    {
+      "folder": "mods",
+      "filename": "aquamirae-neoforge-1.21.1-7.2.13.jar",
+      "url": "https://cdn.modrinth.com/data/k23mNPhZ/versions/lKu7coya/aquamirae-neoforge-1.21.1-7.2.13.jar",
+      "sha512": "90fe46c41a0f44b1cdc64cf59e4000b7e20af3edbde8695b5c1350fe044123f02f6ba1f2b50f435bd1e12c5587a21be3cf77f078060a2029a943f8da6d9f9395",
+      "size": 26105694
     },
     {
       "folder": "mods",
@@ -233,10 +247,24 @@
     },
     {
       "folder": "mods",
+      "filename": "dog-1.2.0-1.21.1-neoforge-hotfix2.jar",
+      "url": "https://cdn.modrinth.com/data/xbaJsoWt/versions/7i4NHXUu/dog-1.2.0-1.21.1-neoforge-hotfix2.jar",
+      "sha512": "00f318f2f5fa47969201db196735b4eec4a887e76d30de931a95eda18bef8f4b0fd1611e81a0407b38eca2b0f0c337383e0ed3d4f842fc1ed71dcdc8c373dfcd",
+      "size": 20503416
+    },
+    {
+      "folder": "mods",
       "filename": "drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/izSIyH5o/drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar",
       "sha512": "b0cf4253aeda467c446ddfe30ba833578b8f470fdb955646b96d68837c788c55976ec60c6922c432a54604f2ac9235d54e1b56dd7942a17de6b6ca38372bb892",
       "size": 281063
+    },
+    {
+      "folder": "mods",
+      "filename": "DungeonsArise-1.21.1-2.1.68-release.jar",
+      "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/XIRJSFQ0/DungeonsArise-1.21.1-2.1.68-release.jar",
+      "sha512": "cf87e06c8a49c9147fac2cf4d218d0e0eb56bb75819ab85f84ed7ae775bb3e259e2ebd5c423696d4d9026f6a69698babf5e7c82c74e480fbbf107359ef30a97e",
+      "size": 11842679
     },
     {
       "folder": "mods",
@@ -338,6 +366,13 @@
     },
     {
       "folder": "mods",
+      "filename": "fragmentum-5.6.0+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/49C5QgTK/versions/7eF6sqOL/fragmentum-5.6.0%2B1.21.1-neoforge.jar",
+      "sha512": "08705dad6f71a55b6d87dc16894c8400b7c7a8435cd12cd91581360c49d9657ef2b65f67d65380147d6312ed03ce8875c91f70d06caafe4fd7879c9d6d0d29d6",
+      "size": 8066262
+    },
+    {
+      "folder": "mods",
       "filename": "funny_graveyards-1.0.jar",
       "url": "https://cdn.modrinth.com/data/PkYtepFd/versions/oclZYSlZ/funny_graveyards-1.0.jar",
       "sha512": "96354227cb947bbf99335b94ae3df3d2c7c2550fc689cad2e88e7506c1eb99dd5320e1697939a796ffc2b8616b409082c67e731d8180b7be5feb9615b54d41bf",
@@ -356,6 +391,13 @@
       "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
       "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
       "size": 639024
+    },
+    {
+      "folder": "mods",
+      "filename": "giant_natural_additions-2.0.0-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/hnrzQdHf/versions/6d5woivs/giant_natural_additions-2.0.0-neoforge-1.21.1.jar",
+      "sha512": "20ab6540874796b64354a2efe7bf5ae8142e65185c8f15625e37df84522b22f4c2c9962c98178ac914d14512cc5d2fbdc4ce00a668c07384ea0a4cd7a94c27ca",
+      "size": 1328152
     },
     {
       "folder": "mods",
@@ -398,6 +440,13 @@
       "url": "https://cdn.modrinth.com/data/USZyvOJq/versions/sJIUKPw2/insanelib-2.5.10.1.jar",
       "sha512": "3a830fd9621e132563c06e74b888a2ea1b040cd2c3c8090eeeef6e1e485ded6737804e24d5174fafdea8d878a7b76992dd2aa02491c217184e065e0ec28adf9a",
       "size": 1321538
+    },
+    {
+      "folder": "mods",
+      "filename": "intheforest-0.2.5-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/pobfpQeU/versions/iw6hsaqN/intheforest-0.2.5-neoforge-1.21.1.jar",
+      "sha512": "102d520254f8a8f6ec8d6ad2fc9e371618f28fbfe277000c9b825c07eadf7a5388a786c5b712f9eceb8f5f8481a5947f931625b0571df4f86374e919001c2823",
+      "size": 2416793
     },
     {
       "folder": "mods",
@@ -513,6 +562,13 @@
     },
     {
       "folder": "mods",
+      "filename": "lodestone-1.21.1-1.8.2.jar",
+      "url": "https://cdn.modrinth.com/data/bN3xUWdo/versions/CohX6yP1/lodestone-1.21.1-1.8.2.jar",
+      "sha512": "6917080339b982d96cb4a7c98205ade5d89730191bc9113f4f8cd36bb1a760a91ad2421c8869c7063f8dea22a200d7d1896e0bb5e0e64119bb7590e32a998a23",
+      "size": 818829
+    },
+    {
+      "folder": "mods",
       "filename": "lootr-neoforge-1.21.1-1.11.38.128.jar",
       "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/ptToQiRD/lootr-neoforge-1.21.1-1.11.38.128.jar",
       "sha512": "6e40c6f6fa3e8a82ad018a8bfe39b79b3117d6567d6dd8205780d823dd8af1785d4a5a85137a620c12a37af8fd666d60f4fb27d71717ece44171f62fab97dbc1",
@@ -545,6 +601,13 @@
       "url": "https://cdn.modrinth.com/data/sWRStFpH/versions/dJNuOIvA/mattupolisphone112.jar",
       "sha512": "b94906807cb221c58fbee45c1c455a41c56807dce6ef12370a418dae250613378cc17b82afa70b6fed8193708b7b4ed75735b87ad3fbdc0f2fbba6f6ef04d16a",
       "size": 1450178
+    },
+    {
+      "folder": "mods",
+      "filename": "mcvmcomputers-1.4.15-1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/l3oi8QvT/versions/fzzyRWBZ/mcvmcomputers-1.4.15-1.21.1-neoforge.jar",
+      "sha512": "9f1c5f428868156f5b2d40765d39d0fa1a377d25bb28495ea24e958d143c39e621988c862aa0b2ae7a49fbe8280c5aca3d9282fa54a930f34bc48594e028fe63",
+      "size": 6367306
     },
     {
       "folder": "mods",
@@ -709,6 +772,20 @@
     },
     {
       "folder": "mods",
+      "filename": "sandworm_mod-1.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/pcE9q6Lu/versions/srkhw3QM/sandworm_mod-1.2.0.jar",
+      "sha512": "d61745f32c8f806ffb1e417bf5059cb9fc9daa5bdf39ec1a45036747b89aed97f2cd245200443fc3db71071f33e5558e86659289eef6e308f16890b94a63dc88",
+      "size": 4508220
+    },
+    {
+      "folder": "mods",
+      "filename": "saysth-neoforge-1.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/4gW3vxEK/versions/y0UNfxec/saysth-neoforge-1.1.1.jar",
+      "sha512": "3d51fe426b94aa956546551ce2a743c1afb4d8c0b542d44e652b92a9a91ee37ebf52089dbccbb9404c1fcb1b3d070cc37f3f66d7be89aaf8bfdffbd24df0eb44",
+      "size": 46483
+    },
+    {
+      "folder": "mods",
       "filename": "simplehats-neoforge-1.21.1-0.4.1.jar",
       "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/t7zbSooi/simplehats-neoforge-1.21.1-0.4.1.jar",
       "sha512": "db4f65911bdfaf21d68dc2d930ef0053069d6c518177b19095c051e0ba77754862c334215c7e613dda90351a86880995e043038ceb40987f5bfcfde72eda6cb3",
@@ -800,10 +877,24 @@
     },
     {
       "folder": "mods",
+      "filename": "tectonic-3.0.28-neoforge-21.1.jar",
+      "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/n4iyW7aB/tectonic-3.0.28-neoforge-21.1.jar",
+      "sha512": "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81",
+      "size": 451757
+    },
+    {
+      "folder": "mods",
       "filename": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
       "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar",
       "sha512": "35298f1682567f63dc16658b04cee5498b30819f1c05f9712b4480d7f5eb17059db3b13ab14f81a05fe257149d11ced2cce2030d3727c1747edd8657c53e2a85",
       "size": 2814865
+    },
+    {
+      "folder": "mods",
+      "filename": "The-God-Legacy-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/XgPGTppa/versions/3p7rrmW2/The-God-Legacy-1.0.0.jar",
+      "sha512": "b1a590b350a58d9c3bf648a01871b2f974654bb39b7fc023583dfb7dda982c5492f63e8520e2fb2f9d3dc7f0c799ec7ef1d2c549b86e52721cfdec830a17a403",
+      "size": 22530946
     },
     {
       "folder": "mods",
@@ -982,6 +1073,13 @@
     },
     {
       "folder": "shaderpacks",
+      "filename": "Foxy-shader-1.4.0-beta.zip",
+      "url": "https://cdn.modrinth.com/data/r0nZtcNz/versions/AgfPSuio/Foxy-shader-1.4.0-beta.zip",
+      "sha512": "796e02755e071ef96e26598831984756ee6a22931a23d2e81df99db313408c22bb896c28e8d5cc2cd81ff9232184598ca948d752221f7fedde039f0d829f5681",
+      "size": 107618697
+    },
+    {
+      "folder": "shaderpacks",
       "filename": "Insanity-Shader-Universal-v1.650.zip",
       "url": "https://cdn.modrinth.com/data/EQWX2WiO/versions/TK0ZSsk0/Insanity-Shader-Universal-v1.650.zip",
       "sha512": "853c610480d50b799c95c43299ac32c0146ed4dd5f833d7a7229ec1f670aac6cc84b672b72d3d572b4fc822ff772d3270cbaa5d476eed9c53b85ee73fd748310",
@@ -1003,6 +1101,13 @@
     },
     {
       "folder": "shaderpacks",
+      "filename": "PathMax 1.zip",
+      "url": "https://cdn.modrinth.com/data/41qDSipJ/versions/wWHJDrc5/PathMax%201.zip",
+      "sha512": "f8a68bd8eba42ae69c7083532c77a28b44e2bf8787b7771b9f1fa7c3517438d12a23df0ee126263bf5013cb1ea93cd99c00f778f73b56d796cfe01bd94dbb57f",
+      "size": 340609
+    },
+    {
+      "folder": "shaderpacks",
       "filename": "photon_v1.4.zip",
       "url": "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip",
       "sha512": "2dec87084dccf91a72a06235ecbfb3627f066699b5f70583f06077cba61433aedbfa6af28eb68bf1cdc726149cc3d9a587517cfab59e6a24e9d6a40b6874d655",
@@ -1021,6 +1126,13 @@
       "url": "https://cdn.modrinth.com/data/kmwfVOoi/versions/cpD4esk9/rethinking-voxels_r0.1-beta9.zip",
       "sha512": "1e32f41e67e527c3c60149677a05b61c6d305e440812e29abba745b8ed304954780ca48d58b834c49835790bc3c4d38f37c893c5cbdfea9edc07b72e1dabd296",
       "size": 8301317
+    },
+    {
+      "folder": "shaderpacks",
+      "filename": "ReVespera VXPT 1.6.0 (Chocapic13 shader edit).zip",
+      "url": "https://cdn.modrinth.com/data/8g4QdJbB/versions/QlZV7g6B/ReVespera%20VXPT%201.6.0%20%28Chocapic13%20shader%20edit%29.zip",
+      "sha512": "c2ac32ac8636d080d6f2f94a0f0a44f5779025adea500fca60135b7e7ad2a03ea3a16f71505a1f0b5b5aadfab8ddbf20f402862e3eaccd1e98cb189a39c3d608",
+      "size": 12905548
     },
     {
       "folder": "shaderpacks",
