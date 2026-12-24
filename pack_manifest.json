@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261224.0100",
+  "pack_version": "1.20261224.0141",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -58,6 +58,13 @@
     },
     {
       "folder": "mods",
+      "filename": "azurelib-neo-1.21.1-3.2.14.jar",
+      "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/SPtZX6BX/azurelib-neo-1.21.1-3.2.14.jar",
+      "sha512": "04fa118bf57b8ab43e4058b3ade7bd1d71e7bf0fbe2be96191c6f5ed54e06093d0a33ba3d418f36cbd053324724213c4150b9bd181465be57c7a2f27dcbfbcb6",
+      "size": 1434347
+    },
+    {
+      "folder": "mods",
       "filename": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
       "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
       "sha512": "f11583b69e1749893d234f48a3ef29791f87f106b484241f8ef512dc2d93e85234950f93d281b427bcfeb1de7edd5d3122eac3e6de8a64682b45283f510de904",
@@ -76,6 +83,13 @@
       "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
       "sha512": "a581c766b6a286e8534f7a5a18d12850e24f7665daa4a74c39bfb44c44cc93ba2b1e6f8ee3ef621040fde4436f17ab15a43741668eeee8f1b4774e0a99a0c760",
       "size": 786009
+    },
+    {
+      "folder": "mods",
+      "filename": "born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar",
+      "url": "https://cdn.modrinth.com/data/1kcHy4de/versions/ttcWWp3r/born_in_chaos_%5BNeoforge%5D_1.21.1_1.7.6.jar",
+      "sha512": "69310fffb1d60f27c75ece2bf2f6feb06f9b364cd772917544fad06cacf24b195f838c6fc3807ca8d5ae84675fb08db59179ced4d18de71b9b7d8ddabe4b0fe7",
+      "size": 11842184
     },
     {
       "folder": "mods",
@@ -653,6 +667,13 @@
     },
     {
       "folder": "mods",
+      "filename": "mobs_of_mythology-neoforge-1.21.1-3.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/avrKhvsK/versions/vmrhjtJx/mobs_of_mythology-neoforge-1.21.1-3.1.0.jar",
+      "sha512": "537cd37e897db58b04f7ed12ce6b52340d7c777d09cfbe55b9efb900139e2e2dc94532dec6f67b59daebcc62ad747dfc4cb55a7fc1f139852402ca68ee6cc58b",
+      "size": 1104772
+    },
+    {
+      "folder": "mods",
       "filename": "modernfix-neoforge-5.29.1+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/ujMe59ec/modernfix-neoforge-5.29.1%2Bmc1.21.1.jar",
       "sha512": "be7b1f20b73d01578f7472852d1150bb13b0af24c278c72ce7de0af64629def26101fc9c6e1cc77673a7f5025001952e793cdafaeb812bcb53f827664095386e",
@@ -692,6 +713,13 @@
       "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/xgAXTl17/mowziesmobs-1.21.1-1.8.2.jar",
       "sha512": "ab10d2f759df613d5094bac26c5a8bbe144786699018f7e4ae027fc4a86632aa7f96206f2c8be9970338eadef42539614a19b41d0d70b6216c3ed1c4c4421f0a",
       "size": 36042925
+    },
+    {
+      "folder": "mods",
+      "filename": "MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/derP0ten/versions/dauEcrnZ/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+      "sha512": "4d969c457a01e49a242ebc03112031bd338be08fc4ab36540b222b0a64e72a778a6534ad2be7c5cf72a5a74e1ce58e66e2999957f68c189c868dbc48bef44708",
+      "size": 1346730
     },
     {
       "folder": "mods",
@@ -762,6 +790,13 @@
       "url": "https://cdn.modrinth.com/data/dw7LChq9/versions/VKC3j9lS/PatPat-1.3.1%2B1.21.1%2Bneoforge.jar",
       "sha512": "a401c5687f8cc20c5c8c2f07bc04fcfaf8df64fcb343bef1a811e367814542633e93765facc0af280a5d427c9c7ecacdb7492d202d8b1ad4d9dfa28ab239e72f",
       "size": 1210834
+    },
+    {
+      "folder": "mods",
+      "filename": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+      "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
+      "size": 1451120
     },
     {
       "folder": "mods",
@@ -846,6 +881,13 @@
       "url": "https://cdn.modrinth.com/data/rGWEHQrP/versions/2iLK0Wz6/smallships-neoforge-1.21.1-2.0.2.jar",
       "sha512": "3ca7ec4a9f6800a5e9f90cb273e8495c5919c2d9a0707160a1d4391fa11c5525e3f76038f877023929d3e3104b3df79e8afc1138de0f7df64530649cb3b76d20",
       "size": 2815793
+    },
+    {
+      "folder": "mods",
+      "filename": "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+      "url": "https://cdn.modrinth.com/data/PuyPazRT/versions/O5EpeqI3/SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+      "sha512": "bfc76f6fd8c388d01b80601ad1b826f6b3f5ec5ea915e5725af129561e6bc4a10890975e6f6d2a0348d842c13042dcf1a9d0a1574fba76bce60119bee76e2dc2",
+      "size": 391053
     },
     {
       "folder": "mods",
