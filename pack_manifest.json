@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261224.0141",
+  "pack_version": "1.20261224.0252",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -1136,6 +1136,20 @@
     },
     {
       "folder": "shaderpacks",
+      "filename": "Bloop-1.8.0-Alpha-3.zip",
+      "url": "https://cdn.modrinth.com/data/Q6RQF9Oa/versions/WvrEQHFq/Bloop-1.8.0-Alpha-3.zip",
+      "sha512": "051a57ebead36f89e7fd572a3ba9c42781c4dc4196cca2e938c7dcd3044450860b9b437931150d7e7ed367b5c47f3e7e50332b99feb1c08127b6fbd4cf10dfd1",
+      "size": 4728538
+    },
+    {
+      "folder": "shaderpacks",
+      "filename": "BSL_v10.1.10.zip",
+      "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/7va59jcf/BSL_v10.1.10.zip",
+      "sha512": "006d309d1283ba95da1f8b6f85f882c8558e33c44f32b625b4e68a0002179b76d99181716d20081239e221f78e66787c395828abc81b0f28080e89895db8b277",
+      "size": 1137708
+    },
+    {
+      "folder": "shaderpacks",
       "filename": "ComplementaryReimagined_r5.10.1.zip",
       "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
       "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
@@ -1150,10 +1164,17 @@
     },
     {
       "folder": "shaderpacks",
-      "filename": "Event-horison-v1.0.zip",
-      "url": "https://cdn.modrinth.com/data/qMyruXtk/versions/Upepw7cA/Event-horison-v1.0.zip",
-      "sha512": "50ba32c3645a092b787d08add8b4a5ce66f04636140e5a7e690d4babf56fdce55c329ddc27d006a579ec15270fd6b907695ed31cbc130d44bf87dbd0e83575d4",
-      "size": 38854
+      "filename": "DrDestens MinecraftShaders v2.1.5.zip",
+      "url": "https://cdn.modrinth.com/data/4kHmJd4i/versions/tAWPqD40/DrDestens%20MinecraftShaders%20v2.1.5.zip",
+      "sha512": "2c3edabd70a2ea3bd074c1d0765df4f49dd14d56a647b35074b7ff3fca11b9a0bc7f27d6e45707672ccd75c953ba0c3a5f2fbd16a8bbff264f56df7a4f289eb6",
+      "size": 158735
+    },
+    {
+      "folder": "shaderpacks",
+      "filename": "FastPBR_v2.0.zip",
+      "url": "https://cdn.modrinth.com/data/ygChbn8J/versions/3MU1pMJY/FastPBR_v2.0.zip",
+      "sha512": "ae4d111fc26df032a3f82c246e530cdf19367d04841dd899bd8c628a71be02efea5ad2b5341431f69c3759bfef7de468f93af378d1015bc949cdac4ef1906f1d",
+      "size": 1118279
     },
     {
       "folder": "shaderpacks",
@@ -1164,17 +1185,10 @@
     },
     {
       "folder": "shaderpacks",
-      "filename": "Insanity-Shader-Universal-v1.650.zip",
-      "url": "https://cdn.modrinth.com/data/EQWX2WiO/versions/TK0ZSsk0/Insanity-Shader-Universal-v1.650.zip",
-      "sha512": "853c610480d50b799c95c43299ac32c0146ed4dd5f833d7a7229ec1f670aac6cc84b672b72d3d572b4fc822ff772d3270cbaa5d476eed9c53b85ee73fd748310",
-      "size": 1037373
-    },
-    {
-      "folder": "shaderpacks",
-      "filename": "Kappa_v5.3.zip",
-      "url": "https://cdn.modrinth.com/data/Y8161YLz/versions/8p4viq8V/Kappa_v5.3.zip",
-      "sha512": "1103f42fe599ac6634675aa58e17de94b77b89ba148f30f3b4168eaebfe9e6ebc7fec76968c33b145d64e3234746efe3a932e0c2c46785f7e1b5b8bda8d355f9",
-      "size": 3872527
+      "filename": "Hysteria-Shaders-Universal-v1.2.1.zip",
+      "url": "https://cdn.modrinth.com/data/iHC8BZn4/versions/u7oNAXa5/Hysteria-Shaders-Universal-v1.2.1.zip",
+      "sha512": "5781ce1d502f1d34325160e8fae511ec64322b6fcdb209c16a2e29a7f76fc38a21c276aeaedb85e593b331f7588847148a118f803c5343eca06863ce8de27a4d",
+      "size": 1578052
     },
     {
       "folder": "shaderpacks",
@@ -1185,10 +1199,17 @@
     },
     {
       "folder": "shaderpacks",
-      "filename": "PathMax 1.zip",
-      "url": "https://cdn.modrinth.com/data/41qDSipJ/versions/wWHJDrc5/PathMax%201.zip",
-      "sha512": "f8a68bd8eba42ae69c7083532c77a28b44e2bf8787b7771b9f1fa7c3517438d12a23df0ee126263bf5013cb1ea93cd99c00f778f73b56d796cfe01bd94dbb57f",
-      "size": 340609
+      "filename": "Mellow v3.5.1.zip",
+      "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/PBhzx8fG/Mellow%20v3.5.1.zip",
+      "sha512": "62a1892563f27fc1ae66e047d52f2b9979c7a67c5dab3ad14089aac721f840d3f663e5b7903de0b21fe3c1798eb5eb698b867483cc32f405153803ee05e898c6",
+      "size": 1973313
+    },
+    {
+      "folder": "shaderpacks",
+      "filename": "Noble v1.9.9.zip",
+      "url": "https://cdn.modrinth.com/data/sclYVqbt/versions/5g32dX2k/Noble%20v1.9.9.zip",
+      "sha512": "737d87aebd18aa594b43f5f7ea3cbabb88d99de7d9ea2a2abbd493dcc5e8fd80ffa88044fabc746b73a6353db0c443473686f9c48946bc3ba965f0a0b2cd8862",
+      "size": 16823335
     },
     {
       "folder": "shaderpacks",
@@ -1199,13 +1220,6 @@
     },
     {
       "folder": "shaderpacks",
-      "filename": "PhotonEngine.zip",
-      "url": "https://cdn.modrinth.com/data/dD5oq1V5/versions/8G0u71Az/PhotonEngine.zip",
-      "sha512": "3387b4745ce2b215ffb1ccd42e0f7c29805f9a221737d4ed193b5c37c31b507c2cb5e3ecf8688a391906394be04e0c0366269ad173ada47e0bceaeef526d1413",
-      "size": 2204250
-    },
-    {
-      "folder": "shaderpacks",
       "filename": "rethinking-voxels_r0.1-beta9.zip",
       "url": "https://cdn.modrinth.com/data/kmwfVOoi/versions/cpD4esk9/rethinking-voxels_r0.1-beta9.zip",
       "sha512": "1e32f41e67e527c3c60149677a05b61c6d305e440812e29abba745b8ed304954780ca48d58b834c49835790bc3c4d38f37c893c5cbdfea9edc07b72e1dabd296",
@@ -1213,17 +1227,17 @@
     },
     {
       "folder": "shaderpacks",
-      "filename": "ReVespera VXPT 1.6.0 (Chocapic13 shader edit).zip",
-      "url": "https://cdn.modrinth.com/data/8g4QdJbB/versions/QlZV7g6B/ReVespera%20VXPT%201.6.0%20%28Chocapic13%20shader%20edit%29.zip",
-      "sha512": "c2ac32ac8636d080d6f2f94a0f0a44f5779025adea500fca60135b7e7ad2a03ea3a16f71505a1f0b5b5aadfab8ddbf20f402862e3eaccd1e98cb189a39c3d608",
-      "size": 12905548
-    },
-    {
-      "folder": "shaderpacks",
       "filename": "Shrimple_v0.12.zip",
       "url": "https://cdn.modrinth.com/data/BS9T99lD/versions/tAx0UOBX/Shrimple_v0.12.zip",
       "sha512": "f294a570889be5397e3b21bdf7376b0dfc30b3ab0adf03ce994e682605374484b6fea4d2d0f6c4b83c54f2787dcc6d2b3a8387fe3dc4b7cb5ca7915d21d1fcd1",
       "size": 10884315
+    },
+    {
+      "folder": "shaderpacks",
+      "filename": "Sildur's Vibrant Shaders v2.03 Extreme.zip",
+      "url": "https://cdn.modrinth.com/data/z8EjLYqN/versions/JrN3IQ5R/Sildur%27s%20Vibrant%20Shaders%20v2.03%20Extreme.zip",
+      "sha512": "0d2f0c5f9856696e0997785df17fe8e92f7a7d4c5b14ed7f5f355cd09b3e688bc6cbb7b3c2c839c42ea08a27d37f76e634cee89560549708cde5e7672d6902e7",
+      "size": 251454
     },
     {
       "folder": "shaderpacks",
@@ -1241,10 +1255,17 @@
     },
     {
       "folder": "shaderpacks",
-      "filename": "VPT-1.3.0.zip",
-      "url": "https://cdn.modrinth.com/data/g2fXmOBp/versions/ICXUPGbM/VPT-1.3.0.zip",
-      "sha512": "fa57693fae5915dd8aea0e0b3d3c3e59c54062662872d6e0da457b7f8b53de924879a22128e3be6d06405a1e7219023050619eb869ac59efffee704c23046a39",
-      "size": 10887936
+      "filename": "superDuperVanilla.zip",
+      "url": "https://cdn.modrinth.com/data/LMIZZNxZ/versions/m7R51bAE/superDuperVanilla.zip",
+      "sha512": "d66ec52ebbfff2aa20b59b664d11f1a676fba89fbe42311eb9e1b3325d944f1d4d488de576722353c487f3f3e058d39d15e83727fede22f892e9a8b129cb4480",
+      "size": 3757719
+    },
+    {
+      "folder": "shaderpacks",
+      "filename": "Visual-Vibrance-v0.3.5a.zip",
+      "url": "https://cdn.modrinth.com/data/l6Uqs2fS/versions/zGC385Y8/Visual-Vibrance-v0.3.5a.zip",
+      "sha512": "6ff69514259793ef54c3e8d9f849da3b23e9bc4a825417401299fae05093574895ed6bf274800db4d85bc0d5e33324b914d645b701c1515093928c6a9291bffe",
+      "size": 4571188
     }
   ]
 }
