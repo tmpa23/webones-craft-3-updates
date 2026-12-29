@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261228.1900",
+  "pack_version": "1.20261229.1534",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -1014,6 +1014,13 @@
       "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/fqFbbxlH/txnilib-2.1.0%2B1.21.1-neoforge.jar",
       "sha512": "7aaa18856b781e50339fd407795d1b42aa2fa78308bb3db1ad7ffd259cfa2f71564372474cf9d3f07f9697d8b37a174bc838c3054728f57a99f5518dec15c413",
       "size": 718922
+    },
+    {
+      "folder": "mods",
+      "filename": "upgrader-neoforge-1.2.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/UQgc9Wcb/versions/n86zXbJ7/upgrader-neoforge-1.2.1%2B1.21.1.jar",
+      "sha512": "dc7ac71bed9d29425c614ce8b8bc28ebf964c0852eb24893a24aa4147b94a2c999c08bdab5dc673176672b7fd280de243982ba7a9f5e0124c328a4b94f78d6d7",
+      "size": 106926
     },
     {
       "folder": "mods",
