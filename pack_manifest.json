@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261229.1606",
+  "pack_version": "1.20261229.2248",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -268,6 +268,13 @@
     },
     {
       "folder": "mods",
+      "filename": "disasterpiece-neoforge-1.21.1-1.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/zJsWS8YV/versions/uGlEqOrk/disasterpiece-neoforge-1.21.1-1.1.5.jar",
+      "sha512": "074c39c261e3f52e32b031347a042fe256ce4ddac0675913e86487eca37d25098894f827480222904337ae73f643ef14ca36bcdacd85e4f4046cac01961a4b5d",
+      "size": 741156
+    },
+    {
+      "folder": "mods",
       "filename": "DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
       "sha512": "42c3f6ccb2b29f32e6c11d148dc5c2dae1e88df5571968807d089187ba765eee01b20d201bb0771054a731011c680820b29865ad38a7a57c77c0a04fcc236935",
@@ -391,13 +398,6 @@
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
       "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
       "size": 121559
-    },
-    {
-      "folder": "mods",
-      "filename": "figura-0.1.6+1.21.1-neoforge-mc.jar",
-      "url": "https://cdn.modrinth.com/data/s9gIPDom/versions/AvgeQoZm/figura-0.1.6%2B1.21.1-neoforge-mc.jar",
-      "sha512": "c1e74ce833887f40af0939a373a77a7ed865ad0dfcbf17441f55f0e77ba0b2bd662f4ab7821a740ba883ce2a650ab5eb70311d1aad5233b2a0f07e6ac41c7691",
-      "size": 2253181
     },
     {
       "folder": "mods",
@@ -744,13 +744,6 @@
     },
     {
       "folder": "mods",
-      "filename": "neufap-neoforge-1.1.2.jar",
-      "url": "https://neufap.com/files/neufap-neoforge-1.1.2.jar",
-      "sha512": "257e816f7ac618a366e926f158eb98a64b2d8e71f67ac39744ea43712bc5b326b76b74079aae7481226aa4984091048e6872ea857448b7f12a3ddf4246f551a6",
-      "size": 45020350
-    },
-    {
-      "folder": "mods",
       "filename": "noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/nJBE6tif/noisium-neoforge-2.3.0%2Bmc1.21-1.21.1.jar",
       "sha512": "b50c37d2f69d51742d4407d272cea525b428784d2a39338d34b692937320495cd77d47b2d2321b3976713447028f50823e9ba44ca618900eba4ced907985ec84",
@@ -783,6 +776,13 @@
       "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
       "sha512": "fc843ef350c4af6748d9fd6ecd3c28f96262cf46d46a8329029f49ea4f9eb87238113a8a415e8bba2c4f346c718bf450194f6f5823dfbf1ae7312529a81c3e5c",
       "size": 1223197
+    },
+    {
+      "folder": "mods",
+      "filename": "papyrus-1.1.0-neoforge-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/FPHrjOgD/papyrus-1.1.0-neoforge-mc1.21.jar",
+      "sha512": "74e7872acac974e058875b20f119f1e884067429ee5b2b1fa205afc3c5d9774079ede41c3fb39dad946f69ffd75aee2641b4421c10162397a691671208bde40d",
+      "size": 1187194
     },
     {
       "folder": "mods",
@@ -947,6 +947,13 @@
     },
     {
       "folder": "mods",
+      "filename": "supermartijn642corelib-1.1.30-neoforge-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/obGIXpaM/supermartijn642corelib-1.1.30-neoforge-mc1.21.jar",
+      "sha512": "7690add2b698001ffedaabc1af67a9bacde3a8acfb83e9d7fb767e07c04ad9b62a2d564c12b277a6debd8a7aecec40117ae359b7cc4def81bae1388b0b40256f",
+      "size": 595774
+    },
+    {
+      "folder": "mods",
       "filename": "supplementaries-1.21.1-4.1.8-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MpRgZvM7/supplementaries-1.21.1-4.1.8-neoforge.jar",
       "sha512": "4b7b367d85bf0f60485b4743421c52bdc02982aa0de1b5ae66f815651e9f334507f810eb795766ca8f3ba2532209bc814d0aff1c87e76cf2dceef89132f98762",
@@ -1007,6 +1014,13 @@
       "url": "https://cdn.modrinth.com/data/R0bDWFAW/versions/OWz8ZVwo/touhoulittlemaid-1.5.4-neoforge%2Bmc1.21.1.jar",
       "sha512": "6baceb029bf8631977627b98bd9ee979414e8a8434d40a1d2b7990754a13dd07b308d2f2106524d76d07f7c9d2dd4864fea4af20db88bdd0d747c2715ae29f7d",
       "size": 24433451
+    },
+    {
+      "folder": "mods",
+      "filename": "trashcans-1.1.3-neoforge-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/4QrnfueM/versions/IxjpMV65/trashcans-1.1.3-neoforge-mc1.21.jar",
+      "sha512": "77a3e59ae187093c4b61449ea9f7dd7408f477a7d351388d571a4b658bd6b4613acae66601e9e31f5c42692d3f285344ed8de67b2e950ef6e97ec84aee50d75f",
+      "size": 173358
     },
     {
       "folder": "mods",
@@ -1091,6 +1105,13 @@
       "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
       "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48",
       "size": 1118651
+    },
+    {
+      "folder": "mods",
+      "filename": "ysm-2.6.5-neoforge+mc1.21.1-release.jar",
+      "url": "https://cdn.modrinth.com/data/86xjpqqS/versions/HZWaR0LY/ysm-2.6.5-neoforge%2Bmc1.21.1-release.jar",
+      "sha512": "75a655fe095565d949aeea5e333f3e1501443b796b250aeabe1ac230c47a99cbac6b7470956b4458f5c982c2cf8a17f170b53e0805b4f4079874fc9975b10dce",
+      "size": 63463229
     },
     {
       "folder": "mods",
