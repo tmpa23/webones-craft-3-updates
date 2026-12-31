@@ -1,12 +1,19 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261229.2248",
+  "pack_version": "1.20261231.0002",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
   "java21_url": "https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jre/hotspot/normal/eclipse",
   "config_bundle_url": "https://raw.githubusercontent.com/tmpa23/webones-craft-3-updates/refs/heads/main/config_bundle.zip",
   "files": [
+    {
+      "folder": "mods",
+      "filename": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+      "url": "https://cdn.modrinth.com/data/v8jzRtAt/versions/X9nq0PvS/%5B1.21.1%5D%20SecurityCraft%20v1.10.2.1.jar",
+      "sha512": "5dcd5a43fd3086d15e1d00cdcdd6e305aece216d769466a809ca77044ec22a799a519504845ffd6fdfd95e632b050e9dbc5e32c918fd88ce3e0e240b587a6b4f",
+      "size": 5193371
+    },
     {
       "folder": "mods",
       "filename": "aaa_particles-neoforge-1.21.1-2.3.4.jar",
@@ -20,6 +27,13 @@
       "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/K5X5qMwG/aether-1.21.1-1.5.10-neoforge.jar",
       "sha512": "4b004daed6d09362646e204f068dee28e80523e705e862778036c492775672071ca9cc95f9574a842f34d2e058b46138c6154c6a2f251dcdad7a8803907dad46",
       "size": 40223909
+    },
+    {
+      "folder": "mods",
+      "filename": "AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/T5hbW7m4/AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar",
+      "sha512": "f423d37e95c82f29c24c1c6983304989f49ed74566aa134f64841062b5621aa0e59bcf40891785d390768f16adc0cf360192eb8d3b1399441b0bafd288525706",
+      "size": 85233801
     },
     {
       "folder": "mods",
@@ -268,13 +282,6 @@
     },
     {
       "folder": "mods",
-      "filename": "disasterpiece-neoforge-1.21.1-1.1.5.jar",
-      "url": "https://cdn.modrinth.com/data/zJsWS8YV/versions/uGlEqOrk/disasterpiece-neoforge-1.21.1-1.1.5.jar",
-      "sha512": "074c39c261e3f52e32b031347a042fe256ce4ddac0675913e86487eca37d25098894f827480222904337ae73f643ef14ca36bcdacd85e4f4046cac01961a4b5d",
-      "size": 741156
-    },
-    {
-      "folder": "mods",
       "filename": "DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
       "sha512": "42c3f6ccb2b29f32e6c11d148dc5c2dae1e88df5571968807d089187ba765eee01b20d201bb0771054a731011c680820b29865ad38a7a57c77c0a04fcc236935",
@@ -307,6 +314,13 @@
       "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
       "sha512": "8eb18a280b265e598540306275b51a165836f4b14c6c703b6ced11fcac50bfab439e4deb69e222f62614a9f15fa0ef58e5bd84e20e37ae57755d9c2f8b134057",
       "size": 220193
+    },
+    {
+      "folder": "mods",
+      "filename": "easaddon-0.17.20.jar",
+      "url": "https://cdn.modrinth.com/data/TUoNu1nC/versions/HaYdakrL/easaddon-0.17.20.jar",
+      "sha512": "cb6524e28021f5bda91b5472c33a74dc17e574e77e5029c09d18303b0c6d34c107227a0d6664b3bb8d08e0ecdf051e6f7388873c28271690e7e993d113ba436d",
+      "size": 1085877
     },
     {
       "folder": "mods",
@@ -370,6 +384,13 @@
       "url": "https://cdn.modrinth.com/data/zi3Fnfmc/versions/h6eJfwiW/etched-5.1.0.jar",
       "sha512": "cfbab71feeec3ea14686916349850a640d6ce51e763ac4f2486ed2cacd8c8042c9e457a51b0822fc7c05268370edbf59a322950cd37fbd1cb55c3b2575c3e4b9",
       "size": 628299
+    },
+    {
+      "folder": "mods",
+      "filename": "exposure-neoforge-1.21.1-1.9.21.jar",
+      "url": "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar",
+      "sha512": "920602f69d1b115956553a351538a0d75b48fc7a2df3a0c8c9c83b7f046d32a46c7b77ad530f9e4119d3b6e4ed405f76133aedbf3135e5ece12435e14a84fef4",
+      "size": 2206630
     },
     {
       "folder": "mods",
@@ -496,6 +517,20 @@
       "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
       "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5",
       "size": 2540723
+    },
+    {
+      "folder": "mods",
+      "filename": "irons_lib-1.21.1-2.5.1.jar",
+      "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/pocbypzL/irons_lib-1.21.1-2.5.1.jar",
+      "sha512": "c656ba622baf6788ec9376ef30291946b0b1aaa8d205e1b537b24e57124db4c0ae7c276e53ed09df643a65e7e840c7f1052b1f05ac88cfff4f27cad9391e2723",
+      "size": 502402
+    },
+    {
+      "folder": "mods",
+      "filename": "irons_spellbooks-1.21.1-3.16.5.jar",
+      "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/ZRR0xe46/irons_spellbooks-1.21.1-3.16.5.jar",
+      "sha512": "fc8eb198ee072765719ad520a45324ebc35df22b6323d689ae814a033953dd7ed378da713605fc698ac2962cead56f58f3bf5d0e1f0e86604c6fa429fdb7ffec",
+      "size": 14079219
     },
     {
       "folder": "mods",
@@ -765,6 +800,13 @@
     },
     {
       "folder": "mods",
+      "filename": "OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/aIleBDMN/OctoLib-NEOFORGE-0.6.3.3%2B1.21.jar",
+      "sha512": "f7b2b16890a5c4cc361f2b8352643d29a7608c57099136f27b3320bed0b90ec8013bc2a1ae20a165cf207f980b32557c7f770007fce44ea1cdae50b679478a8e",
+      "size": 546125
+    },
+    {
+      "folder": "mods",
       "filename": "orbital_railgun-1.2.0+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/m2HPONcc/versions/uwBghLas/orbital_railgun-1.2.0%2Bmc1.21.1.jar",
       "sha512": "40f31f65ba435dc990e8b9afd564510f1d6d48019406799e9be0dd7cf5d125e7d370aefe69a700d5827c8a003ac112ab4f28d88e5611dca331c01295af16cc95",
@@ -793,6 +835,34 @@
     },
     {
       "folder": "mods",
+      "filename": "physics-mod-3.0.37-mc-1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/Xy8aRQKS/versions/J2nDhjf2/physics-mod-3.0.37-mc-1.21.1-neoforge.jar",
+      "sha512": "9211cbae416f803844a8e5c5b514ac5f2b5b3b842ac56e495209550b97e73142c8228339b0a4556cd3b5592e0f20bb17f75c9498a0e263c81cc219b95a523072",
+      "size": 94103630
+    },
+    {
+      "folder": "mods",
+      "filename": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+      "sha512": "fc00450fb6c95ec1779021bdc726122dacb5915c6baddaacc981cd221b01b8db35f2a0dfde5d6fa6766d877266dc82f58854f571ea53cc5c4d468b80e1548a5f",
+      "size": 203149
+    },
+    {
+      "folder": "mods",
+      "filename": "pmshaders-1.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/P8ibnjWb/versions/8ggy1fPu/pmshaders-1.2.0.jar",
+      "sha512": "1ab038f43740f31c481d7529e344f92ea672b01564f18193b5e2d05c7a5e042ca912bbbabf2c0564cdd7ad20e4e27f5dbf70d4a2a14f240e47a1aa48d2639dcc",
+      "size": 62558
+    },
+    {
+      "folder": "mods",
+      "filename": "pmweather-1.21.1-0.17.24-alpha.jar",
+      "url": "https://cdn.modrinth.com/data/TfCsmTLI/versions/etBEr3Bd/pmweather-1.21.1-0.17.24-alpha.jar",
+      "sha512": "8d75e9ffa09e2c8013d632edaf0b7848403c90b97ac584c6f58505f87a8d972212fd6452175ed3aad4d528c429c7a02f6c10bd72bfd4dd4ce17af582f9a4c0c2",
+      "size": 28411828
+    },
+    {
+      "folder": "mods",
       "filename": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
       "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
       "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
@@ -811,6 +881,13 @@
       "url": "https://cdn.modrinth.com/data/Tkikq67H/versions/M9SMxdTX/regions-unexplored-0.6.3-neoforge-21.1.jar",
       "sha512": "744b7c37cfc7613c0c5f8507a309f61adcb117ab4ac1c572ea7b167fa7bc64d6ab0096ef7a1f0be7d33c0614cf01f76b88f25cf35936040938930c82c8f42501",
       "size": 6641783
+    },
+    {
+      "folder": "mods",
+      "filename": "relics-1.21.1-0.12.15.jar",
+      "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/hcBUHkAt/relics-1.21.1-0.12.15.jar",
+      "sha512": "676df0d52faf73ae6f9749274a9976c7c139806cb2a82fae873c1e7a81f972f77e3e5cbb84eedb5b3e16a23d71df832293dd38d7767bd90775147e9fdaee2f1b",
+      "size": 5796010
     },
     {
       "folder": "mods",
@@ -1112,6 +1189,13 @@
       "url": "https://cdn.modrinth.com/data/86xjpqqS/versions/HZWaR0LY/ysm-2.6.5-neoforge%2Bmc1.21.1-release.jar",
       "sha512": "75a655fe095565d949aeea5e333f3e1501443b796b250aeabe1ac230c47a99cbac6b7470956b4458f5c982c2cf8a17f170b53e0805b4f4079874fc9975b10dce",
       "size": 63463229
+    },
+    {
+      "folder": "mods",
+      "filename": "Yudo's VC Interaction v1.jar",
+      "url": "https://cdn.modrinth.com/data/b2rTkKue/versions/64JFkZGl/Yudo%27s%20VC%20Interaction%20v1.jar",
+      "sha512": "848772fb582090cdfbde7dabd1791f450ae5d1a16bfa74e11c6965f8ec3dd6ae7af43fafe0c04008a88dc84b645c0a8317182516f65216dedb8997990783c066",
+      "size": 4757
     },
     {
       "folder": "mods",
