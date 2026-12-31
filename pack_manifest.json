@@ -1,6 +1,6 @@
 {
   "pack_name": "Webones Craft 3",
-  "pack_version": "1.20261231.0002",
+  "pack_version": "1.20261231.0216",
   "minecraft_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -58,6 +58,13 @@
     },
     {
       "folder": "mods",
+      "filename": "ArPhEx-6.0.5e-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/k0RPP4IO/versions/m0plWvwU/ArPhEx-6.0.5e-neoforge-1.21.1.jar",
+      "sha512": "dd6212672cfc2caf02ded982b20656eef7792214fe8889d6c44002bc8ed2ab0ee20adc02b2b6e9da39906c94cd8f19501b877de0e7e96c226ca461337517445f",
+      "size": 17065655
+    },
+    {
+      "folder": "mods",
       "filename": "artifacts-neoforge-13.2.5.jar",
       "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar",
       "sha512": "9079bc8a22c237881b22b38027bbab2a8a2e685a1f49c1e1e0e5796f3e0a5509a130d73753c7b2980f12e4f00845f8e8c967ee969f1eadcd52139c2780afe09d",
@@ -100,6 +107,13 @@
     },
     {
       "folder": "mods",
+      "filename": "BetterPingDisplay-1.21.1-1.1.jar",
+      "url": "https://cdn.modrinth.com/data/ZvaHbwoZ/versions/AzKubcBR/BetterPingDisplay-1.21.1-1.1.jar",
+      "sha512": "301362230f1e66a6725eb20fae106435f2d9561df631a54091956b052f9a2111a230b238dbeb0ae58a5bfa261be43474ab40315e50eebeeacef5a592e2c3bfbb",
+      "size": 13871
+    },
+    {
+      "folder": "mods",
       "filename": "born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar",
       "url": "https://cdn.modrinth.com/data/1kcHy4de/versions/ttcWWp3r/born_in_chaos_%5BNeoforge%5D_1.21.1_1.7.6.jar",
       "sha512": "69310fffb1d60f27c75ece2bf2f6feb06f9b364cd772917544fad06cacf24b195f838c6fc3807ca8d5ae84675fb08db59179ced4d18de71b9b7d8ddabe4b0fe7",
@@ -114,6 +128,13 @@
     },
     {
       "folder": "mods",
+      "filename": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar",
+      "sha512": "2d4d264564d12784f5425177fb1b88b5ec0d1672c0957d6a78eb1e12ffa5e0e31a7f85f8beb9c02df0489043f5d2ae5889fc3f589e8e5f8ee7971a458ba0f34d",
+      "size": 1575450
+    },
+    {
+      "folder": "mods",
       "filename": "butchercraft-2.6.5.jar",
       "url": "https://cdn.modrinth.com/data/MT2Xm0ih/versions/zv719GLo/butchercraft-2.6.5.jar",
       "sha512": "85d761f865e39d80a1746f1e75d26da75bc7ff5f3b647555877adadd65acbd75f4577d731208a72bd7846796e0bde515e1612f824d034a96d3c26d43bba572ee",
@@ -125,6 +146,13 @@
       "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar",
       "sha512": "c1a5915bdf3f15ebfd51bbf501fc76a5c95508d72557f7ae0cb85af2a63cf35f1b8f7844a705f02c29d86a1b2682b5ef3aae1f32e59194edcae52ea40ed402fe",
       "size": 370879
+    },
+    {
+      "folder": "mods",
+      "filename": "cloth-config-15.0.166-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
+      "sha512": "4060291c22073df88e5f79e5f458dc9f3b98ac70d4ea4f13f18bf774a8b18edba7e4c2cb7d9a6ecde28e688164fac9d4e61296f1fc1df28ac80576337392e1ac",
+      "size": 1164704
     },
     {
       "folder": "mods",
@@ -230,6 +258,13 @@
       "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/Z1K0Wxbf/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
       "sha512": "4e37c7729a0d01e937a61ef328a851d14d4c397f27419328a50ce5eaa110155fe72a2eb54bc03060ffe735e671b40213996dde4394338de3dfbc2673b533ed86",
       "size": 1245678
+    },
+    {
+      "folder": "mods",
+      "filename": "cristellib-neoforge-1.21.1-3.1.7.jar",
+      "url": "https://cdn.modrinth.com/data/cl223EMc/versions/Sduz0AWP/cristellib-neoforge-1.21.1-3.1.7.jar",
+      "sha512": "6d21ceb6cd91e63a248251ded3812208ed5ea4f36abb11e8c6e16aa119a95b0e714f59ec7689ae1b1248c9831e5e3e63aa681aa7dfa9b220d93741118466cbd6",
+      "size": 583525
     },
     {
       "folder": "mods",
@@ -415,6 +450,13 @@
     },
     {
       "folder": "mods",
+      "filename": "FastFoodDelightUnofficial-neoforge-1.21.1-1.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/8QeUzWCq/versions/YXahgkWI/FastFoodDelightUnofficial-neoforge-1.21.1-1.0.5.jar",
+      "sha512": "57ab84b8b530a8692485c951718d8e89319b81af4f12bbfb190fe8410058c9d401b1299e868c5e7dc48a1a50b174e2b570815f824aadb17fde722661d8479069",
+      "size": 89019
+    },
+    {
+      "folder": "mods",
       "filename": "ferritecore-7.0.3-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
       "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
@@ -464,6 +506,13 @@
     },
     {
       "folder": "mods",
+      "filename": "idas-1.14.0+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/Z8OZShAU/versions/AIc4TkZo/idas-1.14.0%2B1.21.1-neoforge.jar",
+      "sha512": "140b1050b08938a2edf6fdd47d592b457cd9acce26ee2b2f69ee84bfb316caeab696f85c504e414f5187d42bed6e506e9e9253dc27c17df052c4e6730163def6",
+      "size": 14506561
+    },
+    {
+      "folder": "mods",
       "filename": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
       "sha512": "c115cad7b060373fc597aae08c685e2d56f173b88b792a4a2c229e222f8da293b99865e9553cf716483d3c3d6a18f31c51c5dd55be22d4625ed2c962d7b94fd0",
@@ -496,6 +545,13 @@
       "url": "https://cdn.modrinth.com/data/USZyvOJq/versions/sJIUKPw2/insanelib-2.5.10.1.jar",
       "sha512": "3a830fd9621e132563c06e74b888a2ea1b040cd2c3c8090eeeef6e1e485ded6737804e24d5174fafdea8d878a7b76992dd2aa02491c217184e065e0ec28adf9a",
       "size": 1321538
+    },
+    {
+      "folder": "mods",
+      "filename": "integrated_api-neoforge-1.21.1-1.10.1.jar",
+      "url": "https://cdn.modrinth.com/data/V6fKbpBN/versions/wXucvJM3/integrated_api-neoforge-1.21.1-1.10.1.jar",
+      "sha512": "12592aa6048ca00dad61fe5869e6c1ca8e73df90cc4682f9dadf73b63bdda12c1d4fb804065f5af952b0457c95b755fdd8963f20c0e489f835b7076f07cc50d4",
+      "size": 504189
     },
     {
       "folder": "mods",
@@ -842,6 +898,13 @@
     },
     {
       "folder": "mods",
+      "filename": "placeablemaxwell-2.1.2+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/8yMHBbeg/versions/my3aU76i/placeablemaxwell-2.1.2%2B1.21.1-neoforge.jar",
+      "sha512": "f036e2039400da868568f85b1f0742b6296ebeb2ee4281fd9e389eec24fb4f8d4b7ff38fef4d12c6432364a934e7c99bbf240fb950c55bbb567bd1f5dc74795b",
+      "size": 4307500
+    },
+    {
+      "folder": "mods",
       "filename": "player-animation-lib-forge-2.0.4+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
       "sha512": "fc00450fb6c95ec1779021bdc726122dacb5915c6baddaacc981cd221b01b8db35f2a0dfde5d6fa6766d877266dc82f58854f571ea53cc5c4d468b80e1548a5f",
@@ -863,10 +926,24 @@
     },
     {
       "folder": "mods",
+      "filename": "polymorph-neoforge-1.2.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/9yWvrF5o/polymorph-neoforge-1.2.0%2B1.21.1.jar",
+      "sha512": "dce77fffebae80532fec39d35c9c8b5817ba756bb03569022cc0854a8a6cf1868690f91451b587bd60d813e8403b5de91adbc324796bc423ef28deecfb13c775",
+      "size": 172671
+    },
+    {
+      "folder": "mods",
       "filename": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
       "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
       "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
       "size": 1451120
+    },
+    {
+      "folder": "mods",
+      "filename": "Quark-4.1-492.jar",
+      "url": "https://cdn.modrinth.com/data/qnQsVE2z/versions/net2Kw9Y/Quark-4.1-492.jar",
+      "sha512": "f7b56aa2279bf27a4d421355babff9d195fff5244b965b988c2d0c3cc751f32012e6885288eb7380b6578be718625ce47ab476bd8d53f63f9216749c3f88c03b",
+      "size": 13872221
     },
     {
       "folder": "mods",
@@ -1035,6 +1112,27 @@
       "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MpRgZvM7/supplementaries-1.21.1-4.1.8-neoforge.jar",
       "sha512": "4b7b367d85bf0f60485b4743421c52bdc02982aa0de1b5ae66f815651e9f334507f810eb795766ca8f3ba2532209bc814d0aff1c87e76cf2dceef89132f98762",
       "size": 13948218
+    },
+    {
+      "folder": "mods",
+      "filename": "suspicious_diamonds_neoforge_1.21.1-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/Brz9XHnu/versions/QNuUJ5yb/suspicious_diamonds_neoforge_1.21.1-1.0.0.jar",
+      "sha512": "7c3d858c7cde071de7f573084f7bdcb6f198c89ff9d0ed58bf90ef1c5616acd4e012f105a3502231d62f566ec67b04bf62b098bdfaa881ff39d9d4094ba49a19",
+      "size": 7566
+    },
+    {
+      "folder": "mods",
+      "filename": "t_and_t-fabric-neoforge-1.13.11.jar",
+      "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar",
+      "sha512": "7464b1556250ceee25b4b531e07f65568c98a9d26f97232c1f6016be63ff243891de8283e072981deb968ea7d8b83bdc1579ee842b6b792446f4c26a43af4b62",
+      "size": 3553006
+    },
+    {
+      "folder": "mods",
+      "filename": "takesapillage-1.1.0-1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/pe7FN3d6/versions/JHHF8F55/takesapillage-1.1.0-1.21.1-neoforge.jar",
+      "sha512": "1b4affcc81f83aa6badf79af6e94af8c002ffd76c8c4999bc5face23c65a49f209bf3db6d4a0aa880554cff7bd7c450df6135f7323c5b009392510dc30440a97",
+      "size": 4114212
     },
     {
       "folder": "mods",
@@ -1224,6 +1322,13 @@
       "url": "https://cdn.modrinth.com/data/kidLKymU/versions/8U0dIfSM/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
       "sha512": "385d67e07f2c67af5ea387d92d92949d8f671e8f99204457b6396dbe987ac3b14c2bff765df5fcbaa68016604f82a1fc6ec5a69c012ca22ad088d1a7c9bc135d",
       "size": 461244
+    },
+    {
+      "folder": "mods",
+      "filename": "Zeta-1.1-41.jar",
+      "url": "https://cdn.modrinth.com/data/MVARlG2f/versions/K1ud4eOu/Zeta-1.1-41.jar",
+      "sha512": "a2953ae352d94a62a5d1f0a68cf858611eed2434ce66225aa85ad7720deda2264955a9152bd71a3fb78fda9063cf61cfe842c2068969d082bc70d39c6ab9af5b",
+      "size": 763764
     },
     {
       "folder": "resourcepacks",
